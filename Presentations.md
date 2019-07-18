@@ -1,1 +1,1 @@
-* TBC
+* CodeMagic Journey (by Suesi Tran) [Google Slides](https://docs.google.com/presentation/d/1M3684vLD5O3UolX9xxuuTSFc6__FLQ2FYu2LB43eEyY/edit#slide=id.gc6f73a04f_0_0)
