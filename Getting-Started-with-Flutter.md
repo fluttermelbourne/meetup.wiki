@@ -1,1 +1,1 @@
-This page covers our recommended resources for starting to develop with Flutter. 
+To be Updated - This page covers our recommended reading for setting up & starting to develop with Flutter.
