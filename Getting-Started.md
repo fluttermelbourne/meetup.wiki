@@ -1,4 +1,4 @@
-This page includes all of our current recommended resources for getting started with Flutter.
+This page includes all of our current recommended resources for getting started with Flutter. Come back regularly as we are constantly refining and updating this list.
 
 ## About Flutter
 
