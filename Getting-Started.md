@@ -1,5 +1,7 @@
 This page includes all of our current recommended resources for getting started with Flutter. Come back regularly as we are constantly refining and updating this list.
 
+***
+
 ## About Flutter
 
 If you'd like an introduction on Flutter to understand what it is, how it works and why you might want to develop with it then try these
@@ -25,6 +27,8 @@ If you'd like an introduction on Flutter to understand what it is, how it works 
 If you prefer structured courses with videos, examples and quizzes and cover a large chunk of Flutter developer topics:
 
 * [Build Native Mobile Apps with Flutter](https://www.udacity.com/course/build-native-mobile-apps-with-flutter--ud905) - **(2 - 3 weeks)** Udacity FREE course developed with the Google Flutter team. It will take you two weeks or more to complete and is quite thorough.
+
+***
 
 ## Dart
 
