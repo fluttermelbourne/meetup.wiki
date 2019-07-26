@@ -6,6 +6,8 @@ If you'd like an introduction on Flutter to understand what it is, how it works 
 
 * [Introduction to Flutter](https://docs.google.com/presentation/d/1xlLczLZpew-bsYWIou5IwOYH49CqWalgsluy3PRsplA/edit#slide=id.g3ca3878ed3_2_118) - **(10 min)** A short presentation about what Flutter is and how it works.
 
+***
+
 ## Video Tutorials
 
 [YouTube Flutter Channel](https://www.youtube.com/channel/UCwXdFgeE9KYzlDdR7TG9cMw) is the official channel comprised of several great playlists. All Flutter team videos are posted on this channel.
@@ -15,6 +17,8 @@ If you'd like an introduction on Flutter to understand what it is, how it works 
 * [The Boring Flutter Developer Show](https://youtu.be/vqPG1tU6-c0) - **(1 hour+ each)** Playlist for a series of long unedited sessions where Googlers code Flutter live and make lots of mistakes. Lots to learn here if you have the time.
 
 * [Flutter in Focus](https://youtu.be/wgTBLj7rMPM) - **(7 - 15 min each)** Playlist of explainer videos of moderate length outlining core Flutter concepts and providing sample code to illustrate the concepts. These are essential viewing for any Flutter developer.
+
+***
 
 ## Courses
 
@@ -26,8 +30,7 @@ If you prefer structured courses with videos, examples and quizzes and cover a l
 
 Great resources for getting to know the Dart language a bit better:
 
-[dart.dev](https://dart.dev/) - The official Dart language website is an excellent companion to the official Flutter website. Select the Docs link (top right) to see an index of all the website has to offer. But content we think is essential reading:
-
+* [dart.dev](https://dart.dev/) - The official Dart language website is an excellent companion to the official Flutter website. Select the Docs link (top right) to see an index of all the website has to offer. But content we think is essential reading:
 * [Language Samples](https://dart.dev/samples) - Explains the language basics
 * [A tours of the Dart Language](https://dart.dev/guides/language/language-tour) - A longer explanation of all the features of the Dart language with examples.
 
