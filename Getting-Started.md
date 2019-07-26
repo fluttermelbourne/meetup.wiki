@@ -6,7 +6,7 @@ This page includes all of our current recommended resources for getting started 
 
 ## Video Tutorials
 
-[YouTube Flutter Channel](https://www.youtube.com/channel/UCwXdFgeE9KYzlDdR7TG9cMw)is the official channel comprised of several great playlists:
+[YouTube Flutter Channel](https://www.youtube.com/channel/UCwXdFgeE9KYzlDdR7TG9cMw) is the official channel comprised of several great playlists. All Flutter team videos are posted on this channel.
 
 * [Widget of the Week](https://youtu.be/b_sQ9bMltGU) - Playlist for a series of easy to understand and very short (1 - 3 min) videos explaining how a Flutter widget works. We recommend starting at number one and then picking and choosing the widgets you are interested in.
 
