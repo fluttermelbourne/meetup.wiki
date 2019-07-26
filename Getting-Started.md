@@ -8,7 +8,7 @@ If you'd like an introduction on Flutter to understand what it is, how it works 
 
 ## Video Tutorials
 
-[YouTube Flutter Channel](https://www.youtube.com/channel/UCwXdFgeE9KYzlDdR7TG9cMw) is the official channel for all Flutter team videos. Some of the essential playlists are:
+[YouTube Flutter Channel](https://www.youtube.com/channel/UCwXdFgeE9KYzlDdR7TG9cMw) is the official place for all Flutter team videos. Some of the essential playlists are:
 
 * [Widget of the Week](https://youtu.be/b_sQ9bMltGU) - **(1 - 3 min each)** Playlist for a series of easy to understand and very short videos explaining how a Flutter widget works. We recommend starting at number one and then picking and choosing the widgets you are interested in.
 
