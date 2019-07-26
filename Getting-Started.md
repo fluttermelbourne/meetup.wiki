@@ -2,12 +2,17 @@ This page includes all of our current recommended resources for getting started 
 
 ## About Flutter
 
-[Introduction to Flutter](https://docs.google.com/presentation/d/1xlLczLZpew-bsYWIou5IwOYH49CqWalgsluy3PRsplA/edit#slide=id.g3ca3878ed3_2_118) - A short visual presentation about what Flutter is and how it works.
+[Introduction to Flutter](https://docs.google.com/presentation/d/1xlLczLZpew-bsYWIou5IwOYH49CqWalgsluy3PRsplA/edit#slide=id.g3ca3878ed3_2_118) - A short presentation about what Flutter is and how it works.
 
 ## Video Tutorials
 
-[Widget of the Week](https://youtu.be/b_sQ9bMltGU) - Playlist for a series of easy to understand and very short 1 - 3 min videos explaining how a Flutter widget works. We recommend starting at number one and then picking and choosing the widgets you are interested in.
+[YouTube Flutter Channel](https://www.youtube.com/channel/UCwXdFgeE9KYzlDdR7TG9cMw)is the official channel comprised of several great playlists:
 
+* [Widget of the Week](https://youtu.be/b_sQ9bMltGU) - Playlist for a series of easy to understand and very short (1 - 3 min) videos explaining how a Flutter widget works. We recommend starting at number one and then picking and choosing the widgets you are interested in.
+
+* [The Boring Flutter Developer Show](https://youtu.be/vqPG1tU6-c0) - Playlist for a series of long (1 hour+) unedited sessions where Googlers code Flutter live and make lots of mistakes. Lots to learn here if you have the time.
+
+* [Flutter in Focus](https://youtu.be/wgTBLj7rMPM) - Playlist of explainer videos of moderate length (10 min+) outlining core Flutter concepts and providing sample code to illustrate the concepts. These are essential viewing for any Flutter developer.
 
 ## Courses
 
