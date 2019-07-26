@@ -4,8 +4,8 @@
 
 ## Study Jams
 
-* 
+* TBC upload Study Jam 2019 slides
 
 ## Other Events
 
-* 
+* TBC upload Junior Developers Group Flutter Preview slides
