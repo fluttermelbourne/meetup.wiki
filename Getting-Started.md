@@ -22,4 +22,12 @@ If you prefer structured courses with videos, examples and quizzes and cover a l
 
 * [Build Native Mobile Apps with Flutter](https://www.udacity.com/course/build-native-mobile-apps-with-flutter--ud905) - **(2 - 3 weeks)** Udacity FREE course developed with the Google Flutter team. It will take you two weeks or more to complete and is quite thorough.
 
+## Dart
+
+Great resources for getting to know the Dart language a bit better:
+
+[dart.dev](https://dart.dev/) - The official Dart language website is an excellent companion to the official Flutter website. Select the Docs link (top right) to see an index of all the website has to offer. But content we think is essential reading:
+
+* [Language Samples](https://dart.dev/samples) - Explains the language basics
+* [A tours of the Dart Language](https://dart.dev/guides/language/language-tour) - A longer explanation of all the features of the Dart language with examples.
 
