@@ -4,7 +4,7 @@ This page includes all of our current recommended resources for getting started 
 
 If you'd like an introduction on Flutter to understand what it is, how it works and why you might want to develop with it then try these
 
-* [Introduction to Flutter](https://docs.google.com/presentation/d/1xlLczLZpew-bsYWIou5IwOYH49CqWalgsluy3PRsplA/edit#slide=id.g3ca3878ed3_2_118) - (10 min) A short presentation about what Flutter is and how it works.
+* [Introduction to Flutter](https://docs.google.com/presentation/d/1xlLczLZpew-bsYWIou5IwOYH49CqWalgsluy3PRsplA/edit#slide=id.g3ca3878ed3_2_118) - **(10 min)** A short presentation about what Flutter is and how it works.
 
 ## Video Tutorials
 
