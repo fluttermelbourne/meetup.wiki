@@ -1,4 +1,15 @@
-This page includes all of our current recommended resources for getting started with Flutter. Come back regularly as we are constantly refining and updating this list.
+This page includes all of our current recommended resources for getting started with Flutter. Come back regularly as we are constantly refining and updating this list. The absolute best place to start is the main Flutter page:
+
+https://flutter.dev
+
+* Want to get your tools setup? select **Docs** / **Getting Started** 
+* Want a little more in depth technical info? select **Docs** / **Resources** / **Technical Overview**
+
+## Flutter News
+
+Great sources of news, tutorials and help these are the best we've found to keep you up to date and give you plenty of help:
+
+* [Flutter Weekly](https://flutterweekly.net/) - The best Flutter news and resources straight to your email inbox every Sunday night
 
 ## About Flutter
 
