@@ -23,3 +23,13 @@ by Suesi Tran
 * [Google Play Beta](https://play.google.com/apps/testing/com.nartus.wallet) - Open this link on an Android device to join the Beta testing group and install the app
 
 * [Apple AppStore Beta](https://testflight.apple.com/join/avAmXjzN) - Open this link on an iOS device to join the Beta testing group and install the app
+
+
+***
+
+### Click-A-Pair 
+by Maxsin Lin 
+
+<img src="https://lh3.googleusercontent.com/c_0PqbZU90Y5jFkL9SNbRgoVk-YM0Csc8LGtMPelYrNRg-ASCVum-2_ziGVEApFSe14=s360-rw" width="200">
+
+* [Google Play](https://play.google.com/store/apps/details?id=com.manichord.clickapair) - to install the Android app
