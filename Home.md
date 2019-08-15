@@ -1,1 +1,4 @@
-To be Updated - Main home page and index to all the wiki content.
+Information and resources for the Flutter Melbourne meetup events:
+
+* [Getting Started](https://github.com/fluttermelbourne/meetup/wiki/Getting-Started) with Flutter recommended resources 
+* [Presentations](https://github.com/fluttermelbourne/meetup/wiki/Presentations) from meetup and other events
