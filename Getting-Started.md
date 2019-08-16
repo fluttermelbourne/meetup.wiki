@@ -6,12 +6,13 @@ https://flutter.dev
 * Want a little more in depth technical info? select [Docs / Resources / Technical Overview](https://flutter.dev/docs/resources/technical-overview)
 * Want a quick guides for all the common things? select [Docs / Cookbook](https://flutter.dev/docs/cookbook)
 
-## Flutter News
+## Flutter News & Tutorials
 
 Great sources of news, tutorials and help these are the best we've found to keep you up to date and give you plenty of help:
 
 * [Flutter Weekly](https://flutterweekly.net/) - The best Flutter news and resources straight to your email inbox every Sunday night
-* [Medium](https://medium.com/flutter) - The official Flutter Team's Medium publication
+* [Flutter on Medium](https://medium.com/flutter) - The official Flutter Team's Medium publication
+* [Flutter Community on Medium](https://medium.com/flutter-community) - Community Medium publication with regular community written guides, tutorials and articles
 
 ## About Flutter
 
