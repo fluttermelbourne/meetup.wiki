@@ -1,5 +1,6 @@
-Flutter apps written by members either released or in testing:
+Flutter apps and plugins written by members either released or in testing:
 
+# Apps
 
 ### Rocklogger 
 by Bramley Turner-Jones at [rockgecko.com](https://rockgecko.com/)
@@ -24,7 +25,6 @@ by Suesi Tran
 
 * [Apple AppStore Beta](https://testflight.apple.com/join/avAmXjzN) - Open this link on an iOS device to join the Beta testing group and install the app
 
-
 ***
 
 ### Click-A-Pair 
@@ -33,3 +33,23 @@ by Maxsin Lin
 <img src="https://lh3.googleusercontent.com/c_0PqbZU90Y5jFkL9SNbRgoVk-YM0Csc8LGtMPelYrNRg-ASCVum-2_ziGVEApFSe14=s360-rw" width="200">
 
 * [Google Play](https://play.google.com/store/apps/details?id=com.manichord.clickapair) - to install the Android app
+
+# Plugins
+
+### primary_secondary_progress_bar
+by Suesi Tran
+
+* [pub.dev](https://pub.dev/packages/primary_secondary_progress_bar) - Link to plugin
+
+<img src="https://github.com/suesitran/primary_secondary_progress_bar/raw/master/image/primary_secondary_example.gif" width="250">
+
+***
+
+### slider_side_menu
+by Suesi Tran
+
+* [pub.dev](https://pub.dev/packages/slider_side_menu) - Link to plugin
+
+<img src="https://github.com/suesitran/slider_side_menu/raw/master/screenrecord/demo.gif" width="250">
+
+
