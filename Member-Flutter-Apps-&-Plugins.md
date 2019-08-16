@@ -34,6 +34,8 @@ by Maxsin Lin
 
 * [Google Play](https://play.google.com/store/apps/details?id=com.manichord.clickapair) - to install the Android app
 
+***
+
 # Plugins
 
 ### primary_secondary_progress_bar
