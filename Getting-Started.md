@@ -2,14 +2,16 @@ This page includes all of our current recommended resources for getting started 
 
 https://flutter.dev
 
-* Want to get your tools setup? select **Docs** / **Getting Started** 
-* Want a little more in depth technical info? select **Docs** / **Resources** / **Technical Overview**
+* Want to get your tools setup? select [Docs / Getting Started](https://flutter.dev/docs/get-started/install)
+* Want a little more in depth technical info? select [Docs / Resources / Technical Overview](https://flutter.dev/docs/resources/technical-overview)
+* Want a quick guides for all the common things? select [Docs / Cookbook](https://flutter.dev/docs/cookbook)
 
 ## Flutter News
 
 Great sources of news, tutorials and help these are the best we've found to keep you up to date and give you plenty of help:
 
 * [Flutter Weekly](https://flutterweekly.net/) - The best Flutter news and resources straight to your email inbox every Sunday night
+* [Medium](https://medium.com/flutter) - The official Flutter Team's Medium publication
 
 ## About Flutter
 
