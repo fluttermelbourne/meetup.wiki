@@ -19,7 +19,7 @@ by Bramley Turner-Jones at [rockgecko.com](https://rockgecko.com/)
 ### My Wallet 
 by Suesi Tran
 
-<img src="https://lh3.googleusercontent.com/x3vxD30Y4Nkbm82zY2O_15M5LTUOumfWGM5LpXWKkr5EU0jINLEhoZLu9KY3rbzSxw=h180" width="200">
+<img src="https://lh3.googleusercontent.com/JkL3n6V1JHE5sx4f63IXKxEKFIM9YPN0yZVzLOPkVPdfNQj-ay3UYXpnxkKJBiFjWg=h180" width="200">
 
 * [Google Play Beta](https://play.google.com/apps/testing/com.nartus.wallet) - Open this link on an Android device to join the Beta testing group and install the app
 
