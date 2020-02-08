@@ -1,5 +1,3 @@
-Flutter apps and plugins written by members either released or in testing:
-
 # Apps
 
 ### inspector 360 
