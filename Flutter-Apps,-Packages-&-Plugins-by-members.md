@@ -2,6 +2,22 @@ Flutter apps and plugins written by members either released or in testing:
 
 # Apps
 
+### inspector 360 
+
+Inspector 360 was designed to make life inspecting properties a breeze. Whether you're a property manager or owner, Inspector 360 takes understanding the true condition of your properties to a whole new level. 
+
+by Nima Azimi at [assetowl.com](https://www.assetowl.com/)
+
+<img src="https://lh3.googleusercontent.com/qStaLxlCmyf2XRkCFnbjKhHmlqOjAnh91dIl5delUoezLw-_yrn0VWeto8bjCM9Kvy0D=w3360-h1878-rw" width="250">
+
+
+* [Apple AppStore](https://apps.apple.com/us/app/inspector-360/id1459831218) - Open this link on an iOS device to install the app
+
+* [Google Play](https://play.google.com/store/apps/details?id=com.assetowl.inspector360&hl=en) - Also available as an Android app
+
+
+***
+
 ### Rocklogger 
 by Bramley Turner-Jones at [rockgecko.com](https://rockgecko.com/)
 
@@ -36,7 +52,7 @@ by Maxsin Lin
 
 ***
 
-# Plugins
+# Packages & Plugins
 
 ### primary_secondary_progress_bar
 by Suesi Tran
